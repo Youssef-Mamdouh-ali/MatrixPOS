@@ -147,8 +147,8 @@ Do not delete this folder when installing an update.
 ### Run
 
 ```bash
-git clone https://github.com/Youssef-Mamdouh-ali/cleaning_pos.git
-cd cleaning_pos
+git clone https://github.com/Youssef-Mamdouh-ali/MatrixPOS.git
+cd MatrixPOS
 flutter pub get
 flutter run -d windows
 ```
